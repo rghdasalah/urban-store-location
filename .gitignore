@@ -1,0 +1,7 @@
+data/
+output/
+*.csv
+*.geojson
+*.parquet
+*.pdf
+.ipynb_checkpoints/
